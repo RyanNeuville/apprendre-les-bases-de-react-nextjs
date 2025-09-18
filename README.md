@@ -38,8 +38,8 @@ Chaque dossier contient :
 1. Clone le dépôt :
 
    ```bash
-   git clone https://github.com/ton-profil/apprendre-react-nextjs.git
-   cd apprendre-react-nextjs
+   git clone https://github.com/RyanNeuville/apprendre-les-bases-de-react-nextjs.git
+   cd apprendre-les-bases-de-react-nextjs
    ```
 
 2. Explore les dossiers dans l’ordre (`dom/`, `reactjs/`, `nextjs/`...)
